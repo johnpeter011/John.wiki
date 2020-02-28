@@ -11,6 +11,6 @@ You can post video replies on most networks, like YouTube. If you find a video i
 
 When describing each video you post, you should ask viewers to subscribe to your channel if they have enjoyed your video. Most video sharing sites allow people to subscribe to watch more of your videos, so don't forget to ask people to record it. The more people who subscribe to your channel, the more people will visit every video you make later.
 
-Comments are also important for popularity on many sites. For example, comments on YouTube are particularly important. Always ask people to comment on their information, and only as much as possible at the end of the [Video Wall](https://aristavision.com).
+Comments are also important for popularity on many sites. For example, comments on YouTube are particularly important. Always ask people to comment on their information, and only as much as possible at the end of the <a href="https://aristavision.com/"><b>Video Wall</b></a>.
 
 The good thing is that my efforts will be rewarded many times. The more times your video is viewed, the more likely it is to appear in search results and other listings, which means more people will find it, and it will increase viewership and who knows it before you know it. Yes, you can kill trout.
